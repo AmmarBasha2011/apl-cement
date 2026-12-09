@@ -1,18 +1,19 @@
 {
-  "name": "cement",
-  "version": "1.0.0",
-  "title": "مكتبة cement للغة APL",
-  "description": "إطار تطبيقات سطر الأوامر. كلمات عربية للغة APL تلف حزمة cement.",
-  "entry": "cement_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cement"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cement"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cement"
+ "name": "cement",
+ "version": "1.0.0",
+ "title": "مكتبة cement للغة APL",
+ "description": "إطار تطبيقات سطر الأوامر. كلمات عربية للغة APL تلف حزمة cement.",
+ "entry": "cement_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cement"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cement"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cement",
+ "package": "cement"
 }
